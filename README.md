@@ -1,9 +1,9 @@
-### Building [seedcase.io](https://seedcase.io)
+### Hi, I'm Vince
 
-Offline seed phrase protection through fragmentation.
-Below the threshold, fragments reveal nothing. Together, they restore the seed.
-That is what makes passing crypto on possible.
+Software engineer focused on crypto self-custody and applied cryptography.
 
-Open source work lives in [@seedcaseio](https://github.com/seedcaseio) and is pinned below.
+**Currently building** [seedcase.io](https://seedcase.io): offline seed phrase protection through fragmentation. Open source work in [@seedcaseio](https://github.com/seedcaseio), pinned below.
+
+**Interested in**: secret sharing schemes, post-quantum cryptography, NFC and embedded hardware, AI tooling for developers.
 
 **Contact**: contact@seedcase.io · [X @seedcaseio](https://x.com/seedcaseio)
